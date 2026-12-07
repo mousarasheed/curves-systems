@@ -5,48 +5,24 @@ This repository contains the polynomial systems used in the paper
 > A. Assi, M. Rasheed and A. Steel, *Classification of plane curves of small degrees*.
 
 Some cases of the classification lead to large polynomial systems. The paper gives
-only the number of each system and its solutions. The full systems are here, one file
-per system, in a format that Magma reads directly.
+only the name of each system and its solutions. The full systems are here, one
+text file per system.
 
 **Web page:** https://mousarasheed.github.io/curves-systems/
 **Archived version (Zenodo):** DOI to be added at submission.
 
-## Numbering
+## Names of the systems
 
-Each system has a number T1, T2, T3, … and this number is the one used in the paper
-(for example "System T24"). The file of system T*n* is `systems/Tn.m`.
-
-The numbering is fixed. A number is never changed or reused. New systems, if any,
-receive the next free number.
+Each system has a name such as S6 or T24, which is the name used in the paper.
+The file of a system is `systems/<name>.txt`, for example `systems/S6.txt`.
+The names are fixed and never changed or reused.
 
 ## File format
 
-Each file is a Magma script with three parts.
-
-1. **Header** (Magma comments `//`): the system number, the case of the paper it comes
-   from, the field, the unknowns and the number of equations.
-2. **The system**: the polynomial ring `R` and the sequence `eqs` of equations.
-3. **The solutions** stated in the paper, in the sequence `sols`, followed by a check
-   that each of them satisfies every equation.
-
-A template is in `templates/TEMPLATE.m`.
-
-## Loading a system in Magma
-
-Start Magma in the folder `systems` and type
-
-```
-load "T24.m";
-```
-
-This defines `R`, `eqs` and `sols` and checks the listed solutions. To solve the
-system yourself:
-
-```
-I := ideal<R | eqs>;
-Dimension(I);          // 0 if there are finitely many solutions
-VarietySequence(I);    // the solutions over the field of definition
-```
+Each file is plain text. It contains the tasks of the computation, the equations
+`f1, f2, …` (coefficients that must vanish), the inequations `g1, g2, …`
+(coefficients that must be nonzero) and the added bases. The equations are
+written in Magma syntax and can be copied directly into Magma.
 
 ## How to cite
 
