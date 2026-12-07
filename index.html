@@ -90,7 +90,8 @@
 <p class="authors">Data for the paper by Abdallah Assi, Mousa Rasheed and Allan Steel, <em>Classification of plane curves of small degrees</em>.</p>
 
 <h2>About</h2>
-<p>Some cases of the classification lead to large polynomial systems. The paper gives the number of each system and its solutions. The full systems are listed below, one text file per system. The names of the systems (for example S6 or T24) are the ones used in the paper and never change.</p>
+<p>Some cases of the classification lead to large polynomial systems. The paper refers to each system by its name (for example S6 or T24), and these names never change. The full systems are listed below, one text file per system. Some solutions are given in the paper, the others are given in the table below.</p>
+<p>The page also contains the candidate polynomials (such as h1 and h2) and the bases used in the computations, each in a separate file.</p>
 <p>To cite these data, please cite the paper together with this dataset<span id="doi-sentence">, which will be archived on Zenodo with a permanent DOI</span>.</p>
 
 <h2>Systems</h2>
@@ -112,8 +113,24 @@
   </table>
 </div>
 
+<h2>Candidate polynomials and bases</h2>
+<div class="table-wrap">
+  <table>
+    <thead>
+      <tr>
+        <th>Name</th>
+        <th>Description</th>
+        <th>File</th>
+      </tr>
+    </thead>
+    <tbody id="others-body">
+      <tr><td colspan="3" class="empty">The files will be added here.</td></tr>
+    </tbody>
+  </table>
+</div>
+
 <h2>File format</h2>
-<p>Each system is a plain text file named after the system in the paper, for example <code>S6.txt</code> or <code>T24.txt</code>. A file contains the tasks of the computation, the equations <code>f1, f2, …</code> (coefficients that must vanish), the inequations <code>g1, g2, …</code> (coefficients that must be nonzero) and the added bases. The equations are written in Magma syntax and can be copied directly into Magma.</p>
+<p>All files are plain text. Each system is a file named after the system in the paper, for example <code>S6.txt</code> or <code>T24.txt</code>. A system file contains the tasks of the computation, the equations <code>f1, f2, …</code> (coefficients that must vanish), the inequations <code>g1, g2, …</code> (coefficients that must be nonzero) and the added bases. The candidate polynomials and the bases are in their own files, listed in the second table. All polynomials are written in Magma syntax and can be copied directly into Magma.</p>
 <p>All files are also in the <a href="https://github.com/mousarasheed/curves-systems">GitHub repository</a>.</p>
 
 <footer>Data licensed under CC BY 4.0.</footer>
@@ -140,6 +157,14 @@
           "<td>" + (s.solutions ? s.solutions : "<span class='empty'>see the paper</span>") + "</td>" +
           "<td><a href='" + s.file + "' download>" + name + "</a></td>" +
           "</tr>";
+      }).join("");
+    }
+    var others = (typeof OTHER_FILES !== "undefined" ? OTHER_FILES : []);
+    if (others.length) {
+      document.getElementById("others-body").innerHTML = others.map(function (o) {
+        var name = o.file.split("/").pop();
+        return "<tr><td class='id'>" + o.name + "</td><td>" + o.description + "</td>" +
+          "<td><a href='" + o.file + "' download>" + name + "</a></td></tr>";
       }).join("");
     }
     if (typeof DATA_DOI !== "undefined" && DATA_DOI) {
