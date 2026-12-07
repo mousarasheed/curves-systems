@@ -13,6 +13,5 @@
 const DATA_DOI = "";   // e.g. "10.5281/zenodo.1234567", filled in at submission
 
 const SYSTEMS = [
-  // { id: "T1", origin: "Degrees (6, 4), Section 4.2", equations: 12, unknowns: 9,
-  //   solutions: "a<sub>1</sub> = 0, a<sub>2</sub> = 1", file: "systems/T1.m" },
+  { id: "S6", origin: "semigroup ⟨3,5⟩, NE = {6}", equations: 15, unknowns: 4, solutions: "", file: "systems/S6.txt" },
 ];
