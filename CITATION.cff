@@ -1,0 +1,24 @@
+cff-version: 1.2.0
+message: "If you use these systems, please cite the paper and this dataset."
+title: "Systems for the classification of plane curves of small degrees"
+type: dataset
+authors:
+  - family-names: Assi
+    given-names: Abdallah
+    affiliation: "LAREMA, Université d'Angers"
+  - family-names: Rasheed
+    given-names: Mousa
+    affiliation: "LAREMA, Université d'Angers"
+    orcid: "https://orcid.org/0009-0002-6645-6871"
+  - family-names: Steel
+    given-names: Allan
+license: CC-BY-4.0
+url: "https://mousarasheed.github.io/curves-systems/"
+repository-code: "https://github.com/mousarasheed/curves-systems"
+keywords:
+  - plane curves
+  - one place at infinity
+  - Milnor number
+  - Tjurina number
+  - polynomial systems
+  - Magma
