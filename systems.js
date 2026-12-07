@@ -1,17 +1,25 @@
-// List of the systems shown on the page.
-// One entry per system. The numbers T1, T2, ... are fixed forever:
-// never renumber, never reuse a number. Add new systems at the end.
+// Lists shown on the page.
 //
-// Fields:
-//   id         "T24"
-//   origin     the case of the paper it comes from (plain text or HTML)
+// 1. SYSTEMS: one entry per system. The names (S6, T24, ...) are fixed forever.
+//   id         "S6"
+//   origin     the case of the paper, e.g. "semigroup ⟨4, 6, 13⟩, NE = {1, 3}, case 2"
 //   equations  number of equations
 //   unknowns   number of unknowns
-//   solutions  the solution(s) (plain text or HTML), or "" to show "see the paper"
-//   file       path of the Magma file, "systems/T24.m"
+//   solutions  the solution(s), or "" to show "see the paper"
+//   file       "systems/S6.txt"
+//
+// 2. OTHER_FILES: candidate polynomials and bases, one entry per file.
+//   name         "h1"
+//   description  e.g. "candidate polynomial for semigroup ⟨…⟩" or "basis for system S6"
+//   file         "candidates/h1.txt" or "bases/B1.txt"
 
 const DATA_DOI = "";   // e.g. "10.5281/zenodo.1234567", filled in at submission
 
 const SYSTEMS = [
-  { id: "S6", origin: "semigroup ⟨3,5⟩, NE = {6}", equations: 15, unknowns: 4, solutions: "", file: "systems/S6.txt" },
+  // { id: "S6", origin: "semigroup ⟨…⟩, NE = {…}", equations: 15, unknowns: 4, solutions: "", file: "systems/S6.txt" },
+];
+
+const OTHER_FILES = [
+  // { name: "h1", description: "candidate polynomial, semigroup ⟨…⟩", file: "candidates/h1.txt" },
+  // { name: "B1", description: "basis used for system S6", file: "bases/B1.txt" },
 ];
