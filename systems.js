@@ -17,7 +17,8 @@ const DATA_DOI = "";   // e.g. "10.5281/zenodo.1234567", filled in at submission
 
 const SYSTEMS = [
     { id: "S6", origin: "semigroup ⟨3,5⟩, NE = {6}", equations: 15, unknowns: 4, solutions: "", file: "systems/S6.txt" },
-    { id: "S7", origin: "semigroup ⟨3,5⟩, NE = {3,6}, Case 1", equations: 11, unknowns: 4, solutions: "", file: "systems/S6.txt" },
+    { id: "S7", origin: "semigroup ⟨3,5⟩, NE = {3,6}, Case 1", equations: 11, unknowns: 4, solutions: "", file: "systems/S7.txt" },
+    { id: "S7", origin: "semigroup ⟨3,5⟩, NE = {3,6}, Case 2", equations: 18, unknowns: 3, solutions: "", file: "systems/S8.txt" },
   // { id: "S6", origin: "semigroup ⟨…⟩, NE = {…}", equations: 15, unknowns: 4, solutions: "", file: "systems/S6.txt" },
 ];
 
