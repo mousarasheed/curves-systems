@@ -154,7 +154,7 @@
           "<td>" + s.origin + "</td>" +
           "<td class='num'>" + s.equations + "</td>" +
           "<td class='num'>" + s.unknowns + "</td>" +
-          "<td>" + (s.solutions ? s.solutions : "<span class='empty'>see the paper</span>") + "</td>" +
+          "<td>" + (s.solutionsFile ? "<a href='" + s.solutionsFile + "' download>" + s.solutionsFile.split("/").pop() + "</a>" : (s.solutions ? s.solutions : "<span class='empty'>see the paper</span>")) + "</td>" +
           "<td><a href='" + s.file + "' download>" + name + "</a></td>" +
           "</tr>";
       }).join("");
