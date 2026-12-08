@@ -28,6 +28,7 @@ const SYSTEMS = [
 
     { id: "S16", origin: "semigroup ⟨3,5⟩, NE = {1,3,6}, Case 5", equations: 12, unknowns: 3, solutions: "", file: "systems/S16.txt" },
     { id: "S17", origin: "semigroup ⟨3,5⟩, NE = {0,3,6}, Case 1", equations: 7, unknowns: 3, solutions: "", file: "systems/S17.txt" },
+    { id: "S18", origin: "semigroup ⟨3,5⟩, NE = {0,3,6}, Case 2", equations: 10, unknowns: 3, solutions: "", file: "systems/S18.txt" },
     
   // { id: "S6", origin: "semigroup ⟨…⟩, NE = {…}", equations: 15, unknowns: 4, solutions: "", file: "systems/S6.txt" },
 ];
