@@ -38,8 +38,9 @@ const SYSTEMS = [
     { id: "T2", origin: "semigroup ⟨4,5⟩, NE = {5,6,10}, Case 2", equations: 28, unknowns: 2, solutions: "", file: "systems/T2.txt" },
     { id: "T3", origin: "semigroup ⟨4,5⟩, NE = {5,6,10}, Case 3", equations: 30, unknowns: 3, solutions: "", solutionsFile: "solutions/T3-solutions.txt", file: "systems/T3.txt" },
     { id: "T4", origin: "semigroup ⟨4,5⟩, NE = {2,5,6,10}, Case 1", equations: 28, unknowns: 2, solutions: "", file: "systems/T4.txt" },
-    { id: "T5", origin: "semigroup ⟨4,5⟩, NE = {5,6,10}, Case 2", equations: 33, unknowns: 3, solutions: "", solutionsFile: "solutions/T5-solutions.txt", file: "systems/T5.txt" },
+    { id: "T5", origin: "semigroup ⟨4,5⟩, NE = {2,5,6,10}, Case 2", equations: 33, unknowns: 3, solutions: "", solutionsFile: "solutions/T5-solutions.txt", file: "systems/T5.txt" },
     { id: "T6", origin: "semigroup ⟨4,5⟩, NE = {2,5,6,10}, Case 3", equations: 34, unknowns: 3, solutions: "", file: "systems/T6.txt" },
+    { id: "T7", origin: "semigroup ⟨4,5⟩, NE = {2,5,6,10}, Case 4", equations: 33, unknowns: 3, solutions: "", solutionsFile: "solutions/T7-solutions.txt", file: "systems/T7.txt" },
     
   // { id: "S6", origin: "semigroup ⟨…⟩, NE = {…}", equations: 15, unknowns: 4, solutions: "", file: "systems/S6.txt" },
 ];
