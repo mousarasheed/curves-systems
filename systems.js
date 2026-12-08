@@ -58,7 +58,7 @@ const SYSTEMS = [
     { id: "T22", origin: "semigroup ⟨4,5⟩, NE = {1,2,5,6,10}, Case 7", equations: 17, unknowns: 3, solutions: "", solutionsFile: "solutions/T22-solutions.txt", file: "systems/T22.txt" },
     { id: "T23", origin: "semigroup ⟨4,5⟩, NE = {1,2,5,6,10}, Case 8", equations: 24, unknowns: 3, solutions: "", solutionsFile: "solutions/T23-solutions.txt", file: "systems/T23.txt" },
     { id: "T24", origin: "semigroup ⟨4,5⟩, NE = {1,2,5,6,10}, Case 9", equations: 24, unknowns: 3, solutions: "", solutionsFile: "solutions/T24-solutions.txt", file: "systems/T24.txt" },
-    
+    { id: "T25", origin: "semigroup ⟨4,5⟩, NE = {1,2,5,6,10}, Case 10", equations: 22, unknowns: 3, solutions: "", solutionsFile: "solutions/T25-solutions.txt", file: "systems/T25.txt" },
 
 
     
