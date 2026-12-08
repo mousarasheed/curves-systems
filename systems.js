@@ -51,7 +51,8 @@ const SYSTEMS = [
     { id: "T15", origin: "semigroup ⟨4,5⟩, NE = {0,2,5,6,10}, Case 5", equations: 23, unknowns: 3, solutions: "", solutionsFile: "solutions/T15-solutions.txt", file: "systems/T15.txt" },
     { id: "T16", origin: "semigroup ⟨4,5⟩, NE = {1,2,5,6,10}, Case 1", equations: 16, unknowns: 2, solutions: "", file: "systems/T16.txt" },
     { id: "T17", origin: "semigroup ⟨4,5⟩, NE = {1,2,5,6,10}, Case 2", equations: 17, unknowns: 2, solutions: "", file: "systems/T17.txt" },
-     { id: "T18", origin: "semigroup ⟨4,5⟩, NE = {1,2,5,6,10}, Case 3", equations: 24, unknowns: 2, solutions: "", file: "systems/T18.txt" },
+    { id: "T18", origin: "semigroup ⟨4,5⟩, NE = {1,2,5,6,10}, Case 3", equations: 24, unknowns: 2, solutions: "", file: "systems/T18.txt" },
+    { id: "T19", origin: "semigroup ⟨4,5⟩, NE = {1,2,5,6,10}, Case 4", equations: 21, unknowns: 2, solutions: "", file: "systems/T19.txt" },
     
 
 
