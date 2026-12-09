@@ -69,7 +69,8 @@ const SYSTEMS = [
   // { id: "S6", origin: "semigroup ⟨…⟩, NE = {…}", equations: 15, unknowns: 4, solutions: "", file: "systems/S6.txt" },
 ];
 
-const OTHER_FILES = [
-  // { name: "h1", description: "candidate polynomial, semigroup ⟨…⟩", file: "candidates/h1.txt" },
-  // { name: "B1", description: "basis used for system S6", file: "bases/B1.txt" },
+const CANDIDATES = [
+];
+
+const BASES = [
 ];
