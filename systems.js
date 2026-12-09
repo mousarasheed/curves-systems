@@ -23,7 +23,8 @@ const SYSTEMS = [
     { id: "S10", origin: "semigroup ⟨3,5⟩, NE = {1,6}, Case 2", equations: 17, unknowns: 3, solutions: "", file: "systems/S10.txt" },
     { id: "S11", origin: "semigroup ⟨3,5⟩, NE = {1,6}, Case 3", equations: 18, unknowns: 3, solutions: "", file: "systems/S11.txt" },
     { id: "S12", origin: "semigroup ⟨3,5⟩, NE = {1,3,6}, Case 1", equations: 10, unknowns: 3, solutions: "", file: "systems/S12.txt" },
-    { id: "S13", origin: "semigroup ⟨3,5⟩, NE = {1,3,6}, Case 3", equations: 8, unknowns: 3, solutions: "", file: "systems/S13.txt" },
+    { id: "S13", origin: "semigroup ⟨3,5⟩, NE = {1,3,6}, Case 2", equations: 8, unknowns: 3, solutions: "", file: "systems/S13.txt" },
+    { id: "S14", origin: "semigroup ⟨3,5⟩, NE = {1,3,6}, Case 3", equations: 16, unknowns: 3, solutions: "", file: "systems/S14.txt" },
 
 
     { id: "S16", origin: "semigroup ⟨3,5⟩, NE = {1,3,6}, Case 5", equations: 12, unknowns: 3, solutions: "", file: "systems/S16.txt" },
