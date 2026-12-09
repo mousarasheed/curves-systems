@@ -84,5 +84,7 @@ const BASES = [
     { name: "w5", description: "semigroup ⟨3,5⟩, NE = {1,3,6}, Case 3", file: "bases/w5,5.txt" },
     { name: "w4", description: "semigroup ⟨3,5⟩, NE = {1,3,6}, Case 3", file: "bases/w4,6.txt" },
     { name: "w4", description: "semigroup ⟨3,5⟩, NE = {1,3,6}, Case 4", file: "bases/w4,7.txt" },
-    { name: "w2", description: "semigroup ⟨3,5⟩, NE = {1,3,6}, Case 4", file: "bases/w4,8.txt" },
+    { name: "w2", description: "semigroup ⟨3,5⟩, NE = {1,3,6}, Case 4", file: "bases/w2,8.txt" },
+    { name: "w2", description: "semigroup ⟨3,5⟩, NE = {1,3,6}, Case 5", file: "bases/w2,9.txt" },
+    { name: "w4", description: "semigroup ⟨3,5⟩, NE = {1,3,6}, Case 5", file: "bases/w4,10.txt" },
 ];
