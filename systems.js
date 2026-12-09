@@ -77,4 +77,6 @@ const CANDIDATES = [
 
 
 const BASES = [
+  { name: "w2", description: "semigroup ⟨3,5⟩, NE = {3,6}, Case 2", file: "bases/w2.txt" },
+
 ];
