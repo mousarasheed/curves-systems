@@ -25,6 +25,7 @@ const SYSTEMS = [
     { id: "S12", origin: "semigroup ⟨3,5⟩, NE = {1,3,6}, Case 1", equations: 10, unknowns: 3, solutions: "", file: "systems/S12.txt" },
     { id: "S13", origin: "semigroup ⟨3,5⟩, NE = {1,3,6}, Case 2", equations: 8, unknowns: 3, solutions: "", file: "systems/S13.txt" },
     { id: "S14", origin: "semigroup ⟨3,5⟩, NE = {1,3,6}, Case 3", equations: 16, unknowns: 3, solutions: "", file: "systems/S14.txt" },
+    { id: "S15", origin: "semigroup ⟨3,5⟩, NE = {1,3,6}, Case 4", equations: 15, unknowns: 3, solutions: "", file: "systems/S15.txt" },
 
 
     { id: "S16", origin: "semigroup ⟨3,5⟩, NE = {1,3,6}, Case 5", equations: 12, unknowns: 3, solutions: "", file: "systems/S16.txt" },
