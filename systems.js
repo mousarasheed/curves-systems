@@ -35,7 +35,7 @@ const SYSTEMS = [
     { id: "S20", origin: "semigroup ⟨3,5⟩, NE = {0,3,6}, Case 4", equations: 13, unknowns: 3, solutions: "", file: "systems/S20.txt" },
 
 
-    { id: "S21", origin: "semigroup ⟨3,5⟩, NE = {0,3,6}, Case 5", equations: 15, unknowns: 3, solutions: "", file: "systems/S21.txt" },
+    { id: "S21", origin: "semigroup ⟨3,5⟩, NE = {0,3,6}, Case 5", equations: 15, unknowns: 3, solutions: "", solutionsFile: "solutions/S21-solutions.txt", file: "systems/S21.txt" },
 
 
     { id: "T1", origin: "semigroup ⟨4,5⟩, NE = {5,6,10}, Case 1", equations: 30, unknowns: 2, solutions: "", file: "systems/T1.txt" },
