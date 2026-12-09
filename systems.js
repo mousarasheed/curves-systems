@@ -90,4 +90,6 @@ const BASES = [
     { name: "w2", description: "semigroup ⟨3,5⟩, NE = {0,3,6}, Case 2", file: "bases/w2,11.txt" },
     { name: "w2", description: "semigroup ⟨3,5⟩, NE = {0,3,6}, Case 3", file: "bases/w2,12.txt" },
     { name: "w5", description: "semigroup ⟨3,5⟩, NE = {0,3,6}, Case 4", file: "bases/w5,13.txt" },
+    { name: "w2", description: "semigroup ⟨3,5⟩, NE = {0,3,6}, Case 5", file: "bases/w2,14.txt" },
+    { name: "w5", description: "semigroup ⟨3,5⟩, NE = {0,3,6}, Case 5", file: "bases/w5,15.txt" },
 ];
