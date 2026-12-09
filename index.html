@@ -113,24 +113,28 @@
   </table>
 </div>
 
-<h2>Candidate polynomials and bases</h2>
+<h2>Candidate polynomials</h2>
 <div class="table-wrap">
   <table>
-    <thead>
-      <tr>
-        <th>Name</th>
-        <th>Description</th>
-        <th>File</th>
-      </tr>
-    </thead>
-    <tbody id="others-body">
+    <thead><tr><th>Name</th><th>Description</th><th>File</th></tr></thead>
+    <tbody id="candidates-body">
+      <tr><td colspan="3" class="empty">The files will be added here.</td></tr>
+    </tbody>
+  </table>
+</div>
+
+<h2>Bases</h2>
+<div class="table-wrap">
+  <table>
+    <thead><tr><th>Name</th><th>Description</th><th>File</th></tr></thead>
+    <tbody id="bases-body">
       <tr><td colspan="3" class="empty">The files will be added here.</td></tr>
     </tbody>
   </table>
 </div>
 
 <h2>File format</h2>
-<p>All files are plain text. Each system is a file named after the system in the paper, for example <code>S6.txt</code> or <code>T24.txt</code>. A system file contains the tasks of the computation, the equations <code>f1, f2, …</code> (coefficients that must vanish), the inequations <code>g1, g2, …</code> (coefficients that must be nonzero) and the added bases. The candidate polynomials and the bases are in their own files, listed in the second table. All polynomials are written in Magma syntax and can be copied directly into Magma.</p>
+<p>All files are plain text. Each system is a file named after the system in the paper, for example <code>S6.txt</code> or <code>T24.txt</code>. A system file contains the tasks of the computation, the equations <code>f1, f2, …</code> (coefficients that must vanish), the inequations <code>g1, g2, …</code> (coefficients that must be nonzero) and the added bases. The candidate polynomials and the bases are in their own files, listed in the last two tables. All polynomials are written in Magma syntax and can be copied directly into Magma.</p>
 <p>All files are also in the <a href="https://github.com/mousarasheed/curves-systems">GitHub repository</a>.</p>
 
 <footer>Data licensed under CC BY 4.0.</footer>
@@ -159,14 +163,16 @@
           "</tr>";
       }).join("");
     }
-    var others = (typeof OTHER_FILES !== "undefined" ? OTHER_FILES : []);
-    if (others.length) {
-      document.getElementById("others-body").innerHTML = others.map(function (o) {
+    function fill(id, list) {
+      if (!list.length) return;
+      document.getElementById(id).innerHTML = list.map(function (o) {
         var name = o.file.split("/").pop();
         return "<tr><td class='id'>" + o.name + "</td><td>" + o.description + "</td>" +
           "<td><a href='" + o.file + "' download>" + name + "</a></td></tr>";
       }).join("");
     }
+    fill("candidates-body", typeof CANDIDATES !== "undefined" ? CANDIDATES : []);
+    fill("bases-body", typeof BASES !== "undefined" ? BASES : []);
     if (typeof DATA_DOI !== "undefined" && DATA_DOI) {
       document.getElementById("doi-sentence").innerHTML =
         ", archived on Zenodo: <a href='https://doi.org/" + DATA_DOI + "'>doi:" + DATA_DOI + "</a>";
