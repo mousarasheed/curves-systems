@@ -25,7 +25,7 @@ const SYSTEMS = [
     { id: "S12", origin: "semigroup ⟨3,5⟩, NE = {1,3,6}, Case 1", equations: 10, unknowns: 3, solutions: "", file: "systems/S12.txt" },
     { id: "S13", origin: "semigroup ⟨3,5⟩, NE = {1,3,6}, Case 2", equations: 8, unknowns: 3, solutions: "", file: "systems/S13.txt" },
     { id: "S14", origin: "semigroup ⟨3,5⟩, NE = {1,3,6}, Case 3", equations: 16, unknowns: 3, solutions: "", file: "systems/S14.txt" },
-    { id: "S15", origin: "semigroup ⟨3,5⟩, NE = {1,3,6}, Case 4", equations: 15, unknowns: 3, solutions: "", solutionsFile: "solutions/S15-solutions.txt", file: "systems/S15.txt" },
+    { id: "S15", origin: "semigroup ⟨3,5⟩, NE = {1,3,6}, Case 4", equations: 15, unknowns: 3, solutions: "", solutionsFile: "decompositions/S15-decomposition.txt", file: "systems/S15.txt" },
 
 
     { id: "S16", origin: "semigroup ⟨3,5⟩, NE = {1,3,6}, Case 5", equations: 12, unknowns: 3, solutions: "", file: "systems/S16.txt" },
@@ -35,34 +35,34 @@ const SYSTEMS = [
     { id: "S20", origin: "semigroup ⟨3,5⟩, NE = {0,3,6}, Case 4", equations: 13, unknowns: 3, solutions: "", file: "systems/S20.txt" },
 
 
-    { id: "S21", origin: "semigroup ⟨3,5⟩, NE = {0,3,6}, Case 5", equations: 15, unknowns: 3, solutions: "", solutionsFile: "solutions/S21-solutions.txt", file: "systems/S21.txt" },
+    { id: "S21", origin: "semigroup ⟨3,5⟩, NE = {0,3,6}, Case 5", equations: 15, unknowns: 3, solutions: "", solutionsFile: "decompositions/S21-decomposition.txt", file: "systems/S21.txt" },
 
 
     { id: "T1", origin: "semigroup ⟨4,5⟩, NE = {5,6,10}, Case 1", equations: 30, unknowns: 2, solutions: "", file: "systems/T1.txt" },
     { id: "T2", origin: "semigroup ⟨4,5⟩, NE = {5,6,10}, Case 2", equations: 28, unknowns: 2, solutions: "", file: "systems/T2.txt" },
-    { id: "T3", origin: "semigroup ⟨4,5⟩, NE = {5,6,10}, Case 3", equations: 30, unknowns: 3, solutions: "", solutionsFile: "solutions/T3-solutions.txt", file: "systems/T3.txt" },
+    { id: "T3", origin: "semigroup ⟨4,5⟩, NE = {5,6,10}, Case 3", equations: 30, unknowns: 3, solutions: "", solutionsFile: "decompositions/T3-decomposition.txt", file: "systems/T3.txt" },
     { id: "T4", origin: "semigroup ⟨4,5⟩, NE = {2,5,6,10}, Case 1", equations: 28, unknowns: 2, solutions: "", file: "systems/T4.txt" },
-    { id: "T5", origin: "semigroup ⟨4,5⟩, NE = {2,5,6,10}, Case 2", equations: 33, unknowns: 3, solutions: "", solutionsFile: "solutions/T5-solutions.txt", file: "systems/T5.txt" },
+    { id: "T5", origin: "semigroup ⟨4,5⟩, NE = {2,5,6,10}, Case 2", equations: 33, unknowns: 3, solutions: "", solutionsFile: "decompositions/T5-decomposition.txt", file: "systems/T5.txt" },
     { id: "T6", origin: "semigroup ⟨4,5⟩, NE = {2,5,6,10}, Case 3", equations: 34, unknowns: 3, solutions: "", file: "systems/T6.txt" },
-    { id: "T7", origin: "semigroup ⟨4,5⟩, NE = {2,5,6,10}, Case 4", equations: 33, unknowns: 3, solutions: "", solutionsFile: "solutions/T7-solutions.txt", file: "systems/T7.txt" },
-    { id: "T8", origin: "semigroup ⟨4,5⟩, NE = {2,5,6,10}, Case 5", equations: 32, unknowns: 3, solutions: "", solutionsFile: "solutions/T8-solutions.txt", file: "systems/T8.txt" },
+    { id: "T7", origin: "semigroup ⟨4,5⟩, NE = {2,5,6,10}, Case 4", equations: 33, unknowns: 3, solutions: "", solutionsFile: "decompositions/T7-decomposition.txt", file: "systems/T7.txt" },
+    { id: "T8", origin: "semigroup ⟨4,5⟩, NE = {2,5,6,10}, Case 5", equations: 32, unknowns: 3, solutions: "", solutionsFile: "decompositions/T8-decomposition.txt", file: "systems/T8.txt" },
     { id: "T9", origin: "semigroup ⟨4,5⟩, NE = {1,5,6,10}, Case 1", equations: 20, unknowns: 3, solutions: "", file: "systems/T9.txt" },
     { id: "T10", origin: "semigroup ⟨4,5⟩, NE = {1,5,6,10}, Case 2", equations: 31, unknowns: 3, solutions: "", file: "systems/T10.txt" },
      { id: "T11", origin: "semigroup ⟨4,5⟩, NE = {0,2,5,6,10}, Case 1", equations: 23, unknowns: 3, solutions: "", file: "systems/T11.txt" },
-    { id: "T12", origin: "semigroup ⟨4,5⟩, NE = {0,2,5,6,10}, Case 2", equations: 26, unknowns: 3, solutions: "", solutionsFile: "solutions/T12-solutions.txt", file: "systems/T12.txt" },
+    { id: "T12", origin: "semigroup ⟨4,5⟩, NE = {0,2,5,6,10}, Case 2", equations: 26, unknowns: 3, solutions: "", solutionsFile: "decompositions/T12-decomposition.txt", file: "systems/T12.txt" },
     { id: "T13", origin: "semigroup ⟨4,5⟩, NE = {0,2,5,6,10}, Case 3", equations: 25, unknowns: 3, solutions: "", file: "systems/T13.txt" },
-    { id: "T14", origin: "semigroup ⟨4,5⟩, NE = {0,2,5,6,10}, Case 4", equations: 25, unknowns: 3, solutions: "", solutionsFile: "solutions/T14-solutions.txt", file: "systems/T14.txt" },
-    { id: "T15", origin: "semigroup ⟨4,5⟩, NE = {0,2,5,6,10}, Case 5", equations: 23, unknowns: 3, solutions: "", solutionsFile: "solutions/T15-solutions.txt", file: "systems/T15.txt" },
+    { id: "T14", origin: "semigroup ⟨4,5⟩, NE = {0,2,5,6,10}, Case 4", equations: 25, unknowns: 3, solutions: "", solutionsFile: "decompositions/T14-decomposition.txt", file: "systems/T14.txt" },
+    { id: "T15", origin: "semigroup ⟨4,5⟩, NE = {0,2,5,6,10}, Case 5", equations: 23, unknowns: 3, solutions: "", solutionsFile: "decompositions/T15-decomposition.txt", file: "systems/T15.txt" },
     { id: "T16", origin: "semigroup ⟨4,5⟩, NE = {1,2,5,6,10}, Case 1", equations: 16, unknowns: 2, solutions: "", file: "systems/T16.txt" },
     { id: "T17", origin: "semigroup ⟨4,5⟩, NE = {1,2,5,6,10}, Case 2", equations: 17, unknowns: 2, solutions: "", file: "systems/T17.txt" },
     { id: "T18", origin: "semigroup ⟨4,5⟩, NE = {1,2,5,6,10}, Case 3", equations: 24, unknowns: 2, solutions: "", file: "systems/T18.txt" },
     { id: "T19", origin: "semigroup ⟨4,5⟩, NE = {1,2,5,6,10}, Case 4", equations: 21, unknowns: 2, solutions: "", file: "systems/T19.txt" },
     { id: "T20", origin: "semigroup ⟨4,5⟩, NE = {1,2,5,6,10}, Case 5", equations: 18, unknowns: 2, solutions: "", file: "systems/T20.txt" },
-    { id: "T21", origin: "semigroup ⟨4,5⟩, NE = {1,2,5,6,10}, Case 6", equations: 17, unknowns: 3, solutions: "", solutionsFile: "solutions/T21-solutions.txt", file: "systems/T21.txt" },
-    { id: "T22", origin: "semigroup ⟨4,5⟩, NE = {1,2,5,6,10}, Case 7", equations: 17, unknowns: 3, solutions: "", solutionsFile: "solutions/T22-solutions.txt", file: "systems/T22.txt" },
-    { id: "T23", origin: "semigroup ⟨4,5⟩, NE = {1,2,5,6,10}, Case 8", equations: 24, unknowns: 3, solutions: "", solutionsFile: "solutions/T23-solutions.txt", file: "systems/T23.txt" },
-    { id: "T24", origin: "semigroup ⟨4,5⟩, NE = {1,2,5,6,10}, Case 9", equations: 24, unknowns: 3, solutions: "", solutionsFile: "solutions/T24-solutions.txt", file: "systems/T24.txt" },
-    { id: "T25", origin: "semigroup ⟨4,5⟩, NE = {1,2,5,6,10}, Case 10", equations: 22, unknowns: 3, solutions: "", solutionsFile: "solutions/T25-solutions.txt", file: "systems/T25.txt" },
+    { id: "T21", origin: "semigroup ⟨4,5⟩, NE = {1,2,5,6,10}, Case 6", equations: 17, unknowns: 3, solutions: "", solutionsFile: "decompositions/T21-decomposition.txt", file: "systems/T21.txt" },
+    { id: "T22", origin: "semigroup ⟨4,5⟩, NE = {1,2,5,6,10}, Case 7", equations: 17, unknowns: 3, solutions: "", solutionsFile: "decompositions/T22-decomposition.txt", file: "systems/T22.txt" },
+    { id: "T23", origin: "semigroup ⟨4,5⟩, NE = {1,2,5,6,10}, Case 8", equations: 24, unknowns: 3, solutions: "", solutionsFile: "decompositions/T23-decomposition.txt", file: "systems/T23.txt" },
+    { id: "T24", origin: "semigroup ⟨4,5⟩, NE = {1,2,5,6,10}, Case 9", equations: 24, unknowns: 3, solutions: "", solutionsFile: "decompositions/T24-decomposition.txt", file: "systems/T24.txt" },
+    { id: "T25", origin: "semigroup ⟨4,5⟩, NE = {1,2,5,6,10}, Case 10", equations: 22, unknowns: 3, solutions: "", solutionsFile: "decompositions/T25-decomposition.txt", file: "systems/T25.txt" },
 
 
     
