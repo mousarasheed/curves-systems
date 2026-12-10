@@ -71,6 +71,7 @@ const SYSTEMS = [
 
 const CANDIDATES = [
   { name: "r1", description: "semigroup ⟨3,5⟩, NE = {1,3,6}, Case 3", file: "candidates/r1.txt" },
+  { name: "r2", description: "semigroup ⟨3,5⟩, NE = {1,3,6}, Case 3", file: "candidates/r2.txt" },
   { name: "p1", description: "semigroup ⟨3,5⟩, NE = {1,3,6}, Case 5", file: "candidates/p1.txt" },
   { name: "p2", description: "semigroup ⟨3,5⟩, NE = {1,3,6}, Case 5", file: "candidates/p2.txt" },
   { name: "q1", description: "semigroup ⟨4,5⟩, NE = {1,2,5,6,10}, Case 5", file: "candidates/q1.txt" },
