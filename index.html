@@ -100,7 +100,6 @@
     <thead>
       <tr>
         <th>System</th>
-        <th>Ideal</th>
         <th>Case</th>
         <th class="num">Equations</th>
         <th class="num">Unknowns</th>
@@ -156,7 +155,6 @@
         var name = s.file.split("/").pop();
         return "<tr>" +
           "<td class='id'>" + s.id + "</td>" +
-          "<td>" + (s.id.charAt(0) === "S" ? "I" : "J") + "<sub>" + s.id.slice(1) + "</sub></td>" +
           "<td>" + s.origin + "</td>" +
           "<td class='num'>" + s.equations + "</td>" +
           "<td class='num'>" + s.unknowns + "</td>" +
