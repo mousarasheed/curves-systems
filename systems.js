@@ -24,7 +24,7 @@ const SYSTEMS = [
     { id: "S11", origin: "semigroup ⟨3,5⟩, NE = {1,6}, Case 3", equations: 18, unknowns: 3, solutions: "", file: "systems/S11.txt" },
     { id: "S12", origin: "semigroup ⟨3,5⟩, NE = {1,3,6}, Case 1", equations: 10, unknowns: 3, solutions: "", file: "systems/S12.txt" },
     { id: "S13", origin: "semigroup ⟨3,5⟩, NE = {1,3,6}, Case 2", equations: 8, unknowns: 3, solutions: "", file: "systems/S13.txt" },
-    { id: "S14", origin: "semigroup ⟨3,5⟩, NE = {1,3,6}, Case 3", equations: 16, unknowns: 3, solutions: "", file: "systems/S14.txt" },
+    { id: "S14", origin: "semigroup ⟨3,5⟩, NE = {1,3,6}, Case 3", equations: 16, unknowns: 3, solutions: "", solutionsFile: "decompositions/S14-decomposition.txt", file: "systems/S14.txt" },
     { id: "S15", origin: "semigroup ⟨3,5⟩, NE = {1,3,6}, Case 4", equations: 15, unknowns: 3, solutions: "", solutionsFile: "decompositions/S15-decomposition.txt", file: "systems/S15.txt" },
 
 
