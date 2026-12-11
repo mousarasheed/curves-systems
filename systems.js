@@ -61,7 +61,7 @@ const SYSTEMS = [
     { id: "T21", origin: "semigroup ⟨4,5⟩, NE = {1,2,5,6,10}, Case 6", equations: 17, unknowns: 3, solutions: "", solutionsFile: "decompositions/T21-decomposition.txt", file: "systems/T21.txt" },
     { id: "T22", origin: "semigroup ⟨4,5⟩, NE = {1,2,5,6,10}, Case 7", equations: 17, unknowns: 3, solutions: "", solutionsFile: "decompositions/T22-decomposition.txt", file: "systems/T22.txt" },
     { id: "T23", origin: "semigroup ⟨4,5⟩, NE = {1,2,5,6,10}, Case 8", equations: 24, unknowns: 3, solutions: "", solutionsFile: "decompositions/T23-decomposition.txt", file: "systems/T23.txt" },
-    { id: "T24", origin: "semigroup ⟨4,5⟩, NE = {1,2,5,6,10}, Case 9", equations: 24, unknowns: 3, solutions: "", solutionsFile: "decompositions/T24-decomposition.txt", file: "systems/T24.txt" },
+    { id: "T24", origin: "semigroup ⟨4,5⟩, NE = {1,2,5,6,10}, Case 9", equations: 24, unknowns: 3, solutions: "", file: "systems/T24.txt" },
     { id: "T25", origin: "semigroup ⟨4,5⟩, NE = {1,2,5,6,10}, Case 10", equations: 22, unknowns: 3, solutions: "", solutionsFile: "decompositions/T25-decomposition.txt", file: "systems/T25.txt" },
 
 
