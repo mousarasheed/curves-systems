@@ -84,7 +84,7 @@ const CANDIDATES = [
 
 
 const BASES = [
-    { name: "S-polynomials", description: "Polynomial curves  of degree 4", file: "bases/S-polynomials.txt" }
+    { name: "S-polynomials", description: "Polynomial curves  of degree 4", file: "bases/S-polynomials.txt" },
     { name: "w2", description: "semigroup ⟨3,5⟩, NE = {1,6}, Case 2", file: "bases/w2,1.txt" },
   { name: "w2", description: "semigroup ⟨3,5⟩, NE = {1,6}, Case 2", file: "bases/w2,2.txt" },
     { name: "w4", description: "semigroup ⟨3,5⟩, NE = {1,6}, Case 3", file: "bases/w4,3.txt" },
