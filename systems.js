@@ -71,8 +71,8 @@ const SYSTEMS = [
 
 const CANDIDATES = [
   { name: "r", description: "semigroup ⟨3,5⟩, a = 1: coefficient of t^3 in w_2, the reduction of the S-polynomial of (5,3) (up to a constant). Used in NE = {3,6} Case 2, {1,6} Cases 2–3, {1,3,6} Cases 3–5, {0,3,6} Cases 3–5", file: "candidates/r.txt" },
-  { name: "r'", description: "semigroup ⟨3,5⟩, NE = {1,3,6}, Case 3", file: "candidates/r'.txt" },
-  { name: "r''", description: "semigroup ⟨3,5⟩, NE = {0,3,6}, Case 4", file: "candidates/r''.txt" },
+  { name: "r'", description: "semigroup ⟨3,5⟩, NE = {1,3,6}, Case 3", file: "candidates/r_prime.txt" },
+  { name: "r''", description: "semigroup ⟨3,5⟩, NE = {0,3,6}, Case 4", file: "candidates/r_second.txt" },
     
   { name: "p1", description: "semigroup ⟨3,5⟩, NE = {1,3,6}, Case 5", file: "candidates/p1.txt" },
   { name: "p2", description: "semigroup ⟨3,5⟩, NE = {1,3,6}, Case 5", file: "candidates/p2.txt" },
